@@ -7,6 +7,7 @@
 
         var employee = {
             name: $("#name").val(),
+            gender:$("#gender").val(),
             department: $("#department").val(),
             salary: Number($("#salary").val())
         };
@@ -21,9 +22,9 @@
 
                 alert("Employee Added Successfully.");
 
-                clearForm();
-
                 loadEmployees();
+
+                clearForm();
             },
 
             error: function (xhr) {
@@ -42,6 +43,7 @@
 
             id: Number($("#employeeId").val()),
             name: $("#name").val(),
+            gender: $("#gender").val(),
             department: $("#department").val(),
             salary: Number($("#salary").val())
 
@@ -102,6 +104,8 @@ function loadEmployees() {
 
                     <td>${employee.name}</td>
 
+                    <td>${employee.gender}</td>
+
                     <td>${employee.department}</td>
 
                     <td>${employee.salary}</td>
@@ -161,6 +165,8 @@ function editEmployee(id) {
 
             $("#name").val(employee.name);
 
+            $("#gender").val(employee.gender);
+
             $("#department").val(employee.department);
 
             $("#salary").val(employee.salary);
@@ -219,6 +225,8 @@ function clearForm() {
     $("#employeeId").val("");
 
     $("#name").val("");
+
+    $("#gender").val("");
 
     $("#department").val("");
 
