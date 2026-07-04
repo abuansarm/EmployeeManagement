@@ -1,0 +1,56 @@
+﻿@{
+    ViewData["Title"] = "Employee Management";
+}
+
+<h2> Management</h2>
+
+<input type="hidden" id="employeeId"/>
+
+<div>
+    <label>Name</label><br />
+    <input type="text" id="name" />
+</div>
+
+<br />
+
+<div>
+    <label>Department</label><br />
+    <input type="text" id="department" />
+</div>
+
+<br />
+
+<div>
+    <label>Salary</label><br />
+    <input type="number" id="salary" />
+</div>
+
+<br />
+
+<button id="btnSave">Save</button>
+<button id="btnUpdate" style="display:none;">Update</button>
+
+<br />
+
+<table border="1" cellpadding="8">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Department</th>
+            <th>Salary</th>
+            <th>Edit</th>
+            <th>Delete</th>
+        </tr>
+    </thead>
+
+    <tbody id="employeeTable">
+
+    </tbody>
+</table>
+
+@section Scripts{
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="~/js/employee.js"></script>
+}
